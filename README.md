@@ -17,21 +17,23 @@ Backend Tasking Roadmap -- >  ✅
 |               | Configurar controladores de rutas y definir orientación a objetos en entradas y salidas de ruta                                              |
 |               | Implementar un CRUD básico,  Manejar solicitudes HTTP básicas (GET, POST, PUT, DELETE).                                                      |
 |               | Crear modelos de datos simples.                                                                                                              |
+|               | Gestar una arquitectura básica (Layers, MVP, MVVM).                                                                                          |
 |               | Proteger claves API, Usar variables de entorno para configuraciones sensibles y  Configurar un archivo `.gitignore`.                         |
-|               | Manejar archivos, creación de PDF y envío de EMAIL                                                                                           |
+|               | devolver datos de ruta y emitir el servicio                                                                                                  |
 |               | Manejar excepciones.                                                                                                                         |
 |               | Loggear errores en consola.                                                                                                                  |
+|               | Establecer parametrós de funciones de ruta y ejecutarlos dentro d ela función.                                                               |
 |               | Lectura / Identificación de tematicas referentes a la documentación del framework elegido en su propio sitio web documental                  |
-|               | Implementar middlewares básicos.                                                                                                             |
-|               | Probar rutas manualmente con Postman o curl y/o swagger con openapi                                                                          |
-|               | Serializar datos en JSON, definir profesionalmente la estructura de un json y su comunicación con Rest                                       |
-|               | Implementar autenticación básica con JWT y/o sesiones.                                                                                       |
+|               | Probar rutas manualmente con Postman y/o swagger con openapi                                                                                 |
 |               | Establecer una conexión básica entre frontend y backend.                                                                                     |
 |               | Manejar solicitudes CORS.                                                                                                                    |
 |               | Configurar un servidor de desarrollo e instalar dependencias ej nodemon o Uvicorn para autorecargar cambios.                                 |
 |               | Crear documentación básica de API con Swagger, Obsidian o Postman.                                                                           |
+|               | Igualar contenidos de ejecución en el front a través de un fetch integración                                                                 |
+|               | Emitir datos desde swagger a la BD realizando pruebas de ejecución                                                                           |
 |               | Implementar validaciones básicas usando librerías en cada framework elegido                                                                  |
 | **Sophomore** |                                                                                                                                              |
+|               | Implementar middlewares básicos.                                                                                                             |
 |               | Configurar un servidor de producción con Nginx o Apache.                                                                                     |
 |               | Optimizar consultas SQL para rendimiento.                                                                                                    |
 |               | Diseñar esquemas de bases de datos relacionales.                                                                                             |
@@ -49,6 +51,9 @@ Backend Tasking Roadmap -- >  ✅
 |               | Configurar CI/CD básico para despliegues.                                                                                                    |
 |               | Diseñar APIs RESTful siguiendo buenas prácticas.                                                                                             |
 |               | Configurar microservicios.                                                                                                                   |
+|               | Manejar archivos, creación de PDF y envío de EMAIL                                                                                           ||
+|               | Serializar datos en JSON, definir profesionalmente la estructura de un json y su comunicación con Rest                                       |
+|               | Implementar autenticación básica con JWT y/o sesiones.                                                                                       |
 | **Junior**    |                                                                                                                                              |
 |               | 42. Desarrollar una API RESTful de múltiples recursos.                                                                                       |
 |               | 43. Implementar arquitectura basada en eventos (event-driven).                                                                               |
